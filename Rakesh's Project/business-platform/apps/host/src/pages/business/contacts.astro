@@ -1,0 +1,15 @@
+---
+import BusinessLayout from '../../layouts/BusinessLayout.astro';
+import RemoteModuleLoader from '../../components/RemoteModuleLoader.tsx';
+import { getModulePropsFromSession } from '../../lib/auth';
+
+const moduleProps = await getModulePropsFromSession(Astro.cookies, 'business');
+---
+<BusinessLayout title="Contacts">
+  <RemoteModuleLoader
+    client:only="react"
+    remoteName="contact"
+    exposedModule="./ContactModule"
+    moduleProps={moduleProps}
+  />
+</BusinessLayout>

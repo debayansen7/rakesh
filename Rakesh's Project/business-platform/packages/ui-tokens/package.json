@@ -1,0 +1,10 @@
+{
+  "name": "@platform/ui-tokens",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./tailwind.preset.cjs",
+  "types": "./tailwind.preset.d.ts",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

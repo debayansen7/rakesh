@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Recolor every visible border inside the contact module to the brand color, overriding anexui's
+   default neutral borders. Buttons are handled separately below: anexui's base button class already
+   reserves a 1px border on every variant, so toggling only border-color (not border-width) shows/hides
+   the border on hover without any layout shift. */
+#contact-module *:not(button) {
+  border-color: theme('colors.brand.600') !important;
+}
+#contact-module button {
+  border-color: transparent !important;
+}
+#contact-module button:hover {
+  border-color: theme('colors.brand.600') !important;
+}
